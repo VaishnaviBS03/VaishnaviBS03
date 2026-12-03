@@ -88,8 +88,10 @@ Used historical athletics data to estimate the likelihood of a **women's 200m re
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<!-- The default github-readme-stats host is often rate-limited, so this uses a mirror.
+     If a card ever breaks again, swap the host to github-readme-stats.vercel.app or another mirror. -->
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/>
 
@@ -97,7 +99,8 @@ Used historical athletics data to estimate the likelihood of a **women's 200m re
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviBS03&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%" />
+<!-- Contribution chart (stable service, replaces the activity graph that kept failing) -->
+<img src="https://ghchart.rshah.org/7aa2f7/VaishnaviBS03" alt="Contribution chart" width="90%" />
 
 </div>
 
