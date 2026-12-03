@@ -1,16 +1,27 @@
 <!-- ===================== PROFILE HEADER ===================== -->
-<h1 align="center">Hi, I'm Vaishnavi Bindu Sunil 👋</h1>
-<h3 align="center">Statistical Analyst | Data Operations Analyst | MSc Statistics</h3>
+<div align="center">
 
-<p align="center">
+<!-- Animated Waving Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b82f6,100:8b5cf6&height=200&section=header&text=Vaishnavi%20Bindu%20Sunil&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Statistical%20Analyst%20%7C%20Data%20Operations%20Analyst%20%7C%20MSc%20Statistics&descSize=16&descAlignY=58" alt="Header Banner" width="100%" />
+
+<!-- Animated Typing Subtitle -->
+<a href="https://github.com/VaishnaviBS03">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Turning+Messy+Data+Into+Reliable+Reports+%26+Models;R+%7C+Python+%7C+SQL+%7C+SAS+%7C+Power+BI+%7C+Advanced+Excel;Time-Series+Forecasting+%7C+Spatial+Stats+%7C+Extreme+Value+Theory;Clinical+Research+%26+Data+Quality+Enthusiast" alt="Typing Animation" />
+</a>
+
+<p>
   Turning messy operational and environmental datasets into reliable reports, automated workflows, and statistical models — from time-series forecasting to clinical research analytics.
 </p>
 
-<p align="center">
+<!-- Social & Profile View Badges -->
+<p>
   <a href="https://www.linkedin.com/in/vaishnavi-b-sunil-772396292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:vaishnavibsunil22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/VaishnaviBS03"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=VaishnaviBS03&label=Profile%20Views&color=3b82f6&style=flat" alt="Profile Views" />
 </p>
+
+</div>
 
 ---
 
@@ -86,6 +97,28 @@
 
 ---
 
+### 📈 GitHub Stats & Activity
+
+<div align="center">
+
+<!-- GitHub Stats & Top Languages Cards -->
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+<!-- GitHub Streak Stats -->
+<img src="https://streak-stats.demolab.com/?user=VaishnaviBS03&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+<!-- Animated Contribution Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviBS03&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
+
+</div>
+
+---
+
 ### 🎓 Education & Certifications
 
 **MSc in Statistics**
@@ -116,3 +149,6 @@ Mar Ivanios College, India | 2021 – 2024 | Grade: **A**
 <p align="center">
   <img src="https://img.shields.io/github/followers/VaishnaviBS03?label=Follow&style=social" />
 </p>
+
+<!-- Animated Waving Footer Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:3b82f6,100:0f172a&height=110&section=footer" alt="Footer Banner" width="100%" />
