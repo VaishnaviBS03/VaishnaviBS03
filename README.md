@@ -1,154 +1,118 @@
-<!-- ============================================================
-     GITHUB PROFILE README - Vaishnavi Bindu Sunil
-     Save this as README.md in a repo named VaishnaviBS03 (same as your username)
-     Edit anything between the comment markers below.
-     ============================================================ -->
+<!-- ===================== PROFILE HEADER ===================== -->
+<h1 align="center">Hi, I'm Vaishnavi Bindu Sunil 👋</h1>
+<h3 align="center">Statistical Analyst | Data Operations Analyst | MSc Statistics</h3>
 
-<!-- ===== HERO BANNER ===== -->
-<div align="center">
+<p align="center">
+  Turning messy operational and environmental datasets into reliable reports, automated workflows, and statistical models — from time-series forecasting to clinical research analytics.
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=220&section=header&text=Vaishnavi%20Bindu%20Sunil&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Statistical%20Analyst%20%7C%20Data%20Operations%20Analyst&descSize=18&descAlignY=58" alt="Banner" width="100%"/>
-
-<!-- Typing animation: edit the lines=... part (separate lines with ;) -->
-<a href="https://github.com/VaishnaviBS03">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=MSc+Statistics+%7C+University+of+Exeter;I+turn+messy+data+into+reliable+insights;R+%7C+Python+%7C+SQL+%7C+SAS+%7C+Power+BI;Time-series+%7C+Spatial+Stats+%7C+Extreme+Value+Theory;Sports+person+%F0%9F%8F%83%E2%80%8D%E2%99%80%EF%B8%8F+who+loves+data" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=VaishnaviBS03&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile views"/>
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vaishnavi-b-sunil-772396292/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:vaishnavibsunil22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/VaishnaviBS03"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" /></a>
+</p>
 
 ---
 
-## 👩‍💻 About Me
+### 💼 Professional Experience
 
-<!-- Edit your bio here -->
-MSc Statistics graduate who turns messy operational data into reliable reports and models. At **South West Water**, I cut a manual reporting task from about an hour to ten minutes and cleared a backlog of **1,200+ records to fewer than 10**. I enjoy time-series forecasting, spatial statistics, and building data-quality processes.
+<img align="right" src="./coding.gif" alt="Data analyst coding animation" width="230" />
 
-- 📍 **Based in:** Exeter, UK
-- 💼 **Currently:** Work Planning Technician (Data Analysis & Reporting) at South West Water
-- 🎓 **Education:** MSc Statistics, University of Exeter (2024-25) | BSc Statistics, Mar Ivanios College (2021-24)
-- 🎯 **Looking for:** Statistical analyst roles in clinical research, and data analyst / data operations roles
-- 🏅 **Interests:** Sports, time-series forecasting, extreme value & spatial statistics, reporting automation and data quality
-- 😄 **Fun fact:** I'm a sports person, and I once used extreme value theory to estimate the odds of a women's 200m record being broken
+#### 💧 **Work Planning Technician (Data Analysis & Reporting) — South West Water, UK** *(Dec 2025 – Present)*
+- Designed and streamlined the Skip and Trouble Code reporting process by integrating data from Temetra, MeterMart, Ellipse, and asset databases — cutting report preparation from **1 hour to 10 minutes**
+- Cleared a backlog of over **1,200 outstanding records to fewer than 10** within 3 months by reconciling discrepancies across multiple systems
+- Developed and maintained smart metering (AMI) operational reporting using Excel, SQL-connected data sources, and Power BI for leakage, meter technician, operations, and management teams
+- Created standard operating procedures (SOPs) and reporting templates to improve data quality and knowledge sharing
 
----
+#### 📊 **Sales Analyst (Part-Time) — Jack & Joe, Exeter, UK** *(Jun 2025 – Jan 2026)*
+- Analysed sales and operational data to identify trends, discrepancies, and performance patterns
+- Maintained structured datasets and communicated findings to support operational decisions
 
-## 🛠️ Tech Stack
+#### 🏢 **Supervisor / Shift Operations Lead (Part-Time) — Franco Manca & Namasthe Exeter, UK** *(Oct 2024 – Oct 2026)*
+- Coordinated daily operations, allocated tasks, and maintained accurate operational records in fast-paced teams
 
-<!-- Add or remove badges as your skills grow -->
-<div align="center">
+#### 📋 **HR Operations Intern — Hyreo, India** *(Apr 2024 – Jul 2024)*
+- Maintained Excel recruitment MIS dashboards and charts, updating metrics, joiner status, and RAG classifications to flag joining risks
 
-**Languages & Analytics**
-
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SAS](https://img.shields.io/badge/SAS-0066B2?style=for-the-badge&logo=sas&logoColor=white)
-
-**Tools & Platforms**
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-**Methods**
-
-![Time Series](https://img.shields.io/badge/Time_Series-7aa2f7?style=for-the-badge)
-![Kriging](https://img.shields.io/badge/Spatial_Statistics-bb9af7?style=for-the-badge)
-![EVT](https://img.shields.io/badge/Extreme_Value_Theory-9ece6a?style=for-the-badge)
-![Data Quality](https://img.shields.io/badge/Data_Quality-e0af68?style=for-the-badge)
-
-</div>
+<br clear="right"/>
 
 ---
 
-## 🚀 Featured Projects
+### 🧠 Statistical & Analytical Expertise
 
-<!-- Add GitHub / demo links to each project once the repos are public -->
+#### **Statistical Modelling & Forecasting** ⭐
+- **Time-Series & Deep Learning**: Long-term trend analysis, correlation modelling, and LSTM forecasting on 40+ years of environmental data
+- **Spatial Statistics**: Ordinary Kriging, variogram modelling, and cross-validation for geographic data patterns
+- **Extreme Value Theory (EVT)**: Rare-event modelling and uncertainty quantification on historical athletics records
 
-### 🌊 Marine Environmental Data Forecasting
-Analysed **40+ years** of nutrient and plankton data using time-series analysis, correlation modelling and **LSTM forecasting** to identify long-term trends.
-`Python` `Time Series` `LSTM`
+#### **Data Operations & Quality Assurance**
+- **Data Reconciliation**: Multi-system validation, discrepancy investigation, and exception analysis
+- **Process Automation**: Standardising recurring reporting cycles and transforming manual workflows into repeatable templates
 
-### 🗺️ Spatial Statistics with Kriging
-Applied **Ordinary Kriging** with variogram modelling and cross-validation to investigate spatial patterns.
-`R` `Kriging` `Cross-validation`
-
-### 🏃‍♀️ Extreme Value Theory: Will the 200m Record Fall?
-Used historical athletics data to estimate the likelihood of a **women's 200m record** being broken, modelling rare events and quantifying uncertainty.
-`R` `Extreme Value Theory`
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- The default github-readme-stats host is often rate-limited, so this uses a mirror.
-     If a card ever breaks again, swap the host to github-readme-stats.vercel.app or another mirror. -->
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=VaishnaviBS03&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<!-- Contribution chart (stable service, replaces the activity graph that kept failing) -->
-<img src="https://ghchart.rshah.org/7aa2f7/VaishnaviBS03" alt="Contribution chart" width="90%" />
-
-</div>
+#### **Business Intelligence & Reporting**
+- **Dashboards & MIS**: Interactive Power BI visuals, RAG status tracking, and KPI reporting
+- **Advanced Excel**: Pivot tables, XLOOKUP/VLOOKUP, INDEX-MATCH, and SUMIFS
 
 ---
 
-## 🏆 Achievements & Certifications
+### 📊 Featured Projects
 
-<!-- Update when certificates are completed -->
-- 📜 **Microsoft Power BI Data Analyst Professional Certificate** (in progress, Coursera)
-- 📜 **SAS Programmer Professional Certificate** (in progress, Coursera)
-- ✅ Cleared a backlog of **1,200+ records to fewer than 10** within 3 months
-- ⚡ Cut report preparation from **1 hour to 10 minutes** by integrating data from multiple systems
-- 🎓 BSc Statistics, **A Grade**
+#### **1. 🌊 Marine Environmental Data Forecasting**
+- **Tech**: Python, Time-Series Analysis, Correlation Modelling, LSTM
+- Analysed **40+ years** of nutrient and plankton datasets using statistical time-series methods and **LSTM neural networks** to uncover long-term ecological trends
 
----
+#### **2. 🗺️ Spatial Statistics with Kriging**
+- **Tech**: R, Ordinary Kriging, Variogram Modelling, Cross-Validation
+- Investigated geographic patterns by fitting spatial variograms and validating **Ordinary Kriging** predictions through cross-validation
 
-## 📚 Currently Learning
-
-- 📈 Power BI
-- 🧪 SAS programming
-- 🏥 Clinical research statistics
+#### **3. 🏃‍♀️ Extreme Value Theory: Women's 200m Record Analysis**
+- **Tech**: R, Extreme Value Theory (EVT), Uncertainty Quantification
+- Modelled tail behavior and rare events on historical athletics data to estimate the probability of a women's 200m world record being broken
 
 ---
 
-## 🤝 Open to Collaborate On
+### 🛠️ Technical Skills
 
-- 🔬 Research projects
-- 📊 Data analysis projects
-- 🏥 Opportunities in clinical research
+<p align="left">
+<img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAS-0066B2?style=flat&logo=sas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
+</p>
 
 ---
 
-## 📫 Connect With Me
+### 🎓 Education & Certifications
 
-<div align="center">
+**MSc in Statistics**
+University of Exeter, UK | 2024 – 2025
 
-<a href="https://www.linkedin.com/in/vaishnavi-b-sunil-772396292/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:vaishnavibsunil22@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/VaishnaviBS03">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+**BSc in Statistics**
+Mar Ivanios College, India | 2021 – 2024 | Grade: **A**
 
-<br/><br/>
+- 📜 **SAS Programmer Professional Certificate** — Coursera *(Oct 2026 – Present)*
+- 📜 **Microsoft Power BI Data Analyst Professional Certificate** — Coursera *(Jul 2026 – Present)*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer" alt="Footer" width="100%"/>
+---
 
-</div>
+### 🌱 Currently Exploring
+
+- Clinical research statistics and biostatistical analysis
+- Advanced SAS programming and statistical reporting
+- End-to-end automated BI dashboards in Power BI
+
+---
+
+### 📫 Connect With Me
+
+- **Email**: [vaishnavibsunil22@gmail.com](mailto:vaishnavibsunil22@gmail.com)
+- **LinkedIn**: [linkedin.com/in/vaishnavi-b-sunil](https://www.linkedin.com/in/vaishnavi-b-sunil-772396292/)
+- **GitHub**: [github.com/VaishnaviBS03](https://github.com/VaishnaviBS03)
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/VaishnaviBS03?label=Follow&style=social" />
+</p>
