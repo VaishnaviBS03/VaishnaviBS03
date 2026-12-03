@@ -101,19 +101,19 @@
 
 <div align="center">
 
-<!-- GitHub Stats & Top Languages Cards -->
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<!-- Reliable Mirror for GitHub Stats & Top Languages -->
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/>
 
-<!-- GitHub Streak Stats -->
+<!-- Working GitHub Streak Stats -->
 <img src="https://streak-stats.demolab.com/?user=VaishnaviBS03&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/>
 
-<!-- Animated Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VaishnaviBS03&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="95%" />
+<!-- Reliable Contribution Graph (non-Vercel) -->
+<img src="https://ghchart.rshah.org/3b82f6/VaishnaviBS03" alt="Contribution Graph" width="90%" />
 
 </div>
 
