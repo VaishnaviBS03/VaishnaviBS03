@@ -30,7 +30,7 @@
 <img align="right" src="./coding.gif" alt="Data analyst coding animation" width="230" />
 
 #### 💧 **Work Planning Technician (Data Analysis & Reporting) — South West Water, UK** *(Dec 2025 – Present)*
-- Designed and streamlined the Skip and Trouble Code reporting process by integrating data from Temetra, MeterMart, Ellipse, and asset databases — cutting report preparation from **1 hour to 10 minutes**
+- Streamlined the Skip and Trouble Code reporting process by integrating data from Temetra, MeterMart, Ellipse, and asset databases — cutting report preparation from **1 hour to 10 minutes**
 - Cleared a backlog of over **1,200 outstanding records to fewer than 10** within 3 months by reconciling discrepancies across multiple systems
 - Developed and maintained smart metering (AMI) operational reporting using Excel, SQL-connected data sources, and Power BI for leakage, meter technician, operations, and management teams
 - Created standard operating procedures (SOPs) and reporting templates to improve data quality and knowledge sharing
@@ -76,9 +76,9 @@
 - **Tech**: R, Ordinary Kriging, Variogram Modelling, Cross-Validation
 - Investigated geographic patterns by fitting spatial variograms and validating **Ordinary Kriging** predictions through cross-validation
 
-#### **3. 🏃‍♀️ Extreme Value Theory: Women's 200m Record Analysis**
+#### **3. 🏃‍♀️ Extreme Value Theory: Women's 100m Record Analysis**
 - **Tech**: R, Extreme Value Theory (EVT), Uncertainty Quantification
-- Modelled tail behavior and rare events on historical athletics data to estimate the probability of a women's 200m world record being broken
+- Modelled tail behavior and rare events on historical athletics data to estimate the probability of a women's 100m world record being broken
 
 ---
 
