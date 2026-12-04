@@ -6,11 +6,11 @@
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/VaishnaviBS03">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Turning+Messy+Data+Into+Reliable+Reports+%26+Models;R+%7C+Python+%7C+SQL+%7C+SAS+%7C+Power+BI+%7C+Advanced+Excel;Time-Series+Forecasting+%7C+Spatial+Stats+%7C+Extreme+Value+Theory;Water+%26+Environmental+Data+%7C+Exploring+Clinical+Research" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Turning+Messy+Data+Into+Reliable+Reports+%26+Models;R+%7C+Python+%7C+SQL+%7C+SAS+%7C+Power+BI+%7C+Advanced+Excel;Time-Series+Forecasting+%7C+Spatial+Stats+%7C+Extreme+Value+Theory;Clinical+Research+%26+Data+Quality+Enthusiast" alt="Typing Animation" />
 </a>
 
 <p>
-  Turning messy operational and environmental datasets into reliable reports, automated workflows, and statistical models — focused on utilities and environmental analytics, and growing into clinical research analytics.
+  Turning messy operational and environmental datasets into reliable reports, automated workflows, and statistical models — from time-series forecasting to clinical research analytics.
 </p>
 
 <!-- Social & Profile View Badges -->
@@ -25,42 +25,64 @@
 
 ---
 
-### 📊 Featured Projects
+### 💼 Professional Experience
 
-#### **1. 🌊 [Marine Environmental Data Forecasting](https://github.com/VaishnaviBS03/Atlantic-Ocean-Current-Forecast)**
-- **Tech**: Python, Time-Series Analysis, Correlation Modelling, LSTM
-- Analysed **40+ years** of nutrient and plankton datasets using statistical time-series methods and **LSTM neural networks** to uncover long-term ecological trends
-
-#### **2. 🗺️ [Spatial Statistics with Kriging](https://github.com/VaishnaviBS03/Spatial-Kriging-Analysis)**
-- **Tech**: R, Ordinary Kriging, Variogram Modelling, Cross-Validation
-- Investigated geographic patterns by fitting spatial variograms and validating **Ordinary Kriging** predictions through cross-validation
-
-#### **3. 🏃‍♀️ [Extreme Value Theory: Women's 200m Record Analysis](https://github.com/VaishnaviBS03/Sports-Analysis)**
-- **Tech**: R, Extreme Value Theory (EVT), Uncertainty Quantification
-- Modelled tail behavior and rare events on historical athletics data to estimate the probability of a women's 200m world record being broken
-
-#### **4. ⌚ [Whoop Data Analysis](https://github.com/VaishnaviBS03/Whoop-Data-Analysis)**
-- **Tech**: Python / R, Exploratory Data Analysis, Time-Series Trends
-- Analysed personal recovery, sleep, and strain metrics to identify physiological patterns and training load relationships
-
-#### **5. 🌸 [Hibiblooms](https://github.com/VaishnaviBS03/Hibiblooms)** *(Uploading Soon)*
-- **Tech**: Data Analysis, Reporting & Operations
-- Structured data tracking and analytical reporting project *(update link and summary once repository is live)*
-
----
-
-### 💼 Experience
+<img align="right" src="./coding.gif" alt="Data analyst coding animation" width="230" />
 
 #### 💧 **Work Planning Technician (Data Analysis & Reporting) — South West Water, UK** *(Dec 2025 – Present)*
 - Streamlined the Skip and Trouble Code reporting process by integrating data from Temetra, MeterMart, Ellipse, and asset databases — cutting report preparation from **1 hour to 10 minutes**
 - Cleared a backlog of over **1,200 outstanding records to fewer than 10** within 3 months by reconciling discrepancies across multiple systems
+- Developed and maintained smart metering (AMI) operational reporting using Excel, SQL-connected data sources, and Power BI for leakage, meter technician, operations, and management teams
+- Created standard operating procedures (SOPs) and reporting templates to improve data quality and knowledge sharing
+
+#### 📊 **Sales Analyst (Part-Time) — Jack & Joe, Exeter, UK** *(Jun 2025 – Jan 2026)*
+- Analysed sales and operational data to identify trends, discrepancies, and performance patterns
+- Maintained structured datasets and communicated findings to support operational decisions
+
+#### 🏢 **Supervisor / Shift Operations Lead (Part-Time) — Franco Manca & Namasthe Exeter, UK** *(Oct 2024 – Oct 2026)*
+- Coordinated daily operations, allocated tasks, and maintained accurate operational records in fast-paced teams
+
+#### 📋 **HR Operations Intern — Hyreo, India** *(Apr 2024 – Jul 2024)*
+- Maintained Excel recruitment MIS dashboards and charts, updating metrics, joiner status, and RAG classifications to flag joining risks
+
+<br clear="right"/>
 
 ---
 
-### 🧠 Core Expertise & Technical Skills
+### 🧠 Statistical & Analytical Expertise
 
-- **Statistical Modelling**: Time-series analysis & forecasting (LSTM), spatial statistics (Ordinary Kriging, variograms), Extreme Value Theory (EVT), cross-validation
-- **Data Operations & BI**: Multi-system data reconciliation, exception analysis, workflow automation, SOP documentation, KPI dashboards
+#### **Statistical Modelling & Forecasting** ⭐
+- **Time-Series & Deep Learning**: Long-term trend analysis, correlation modelling, and LSTM forecasting on 40+ years of environmental data
+- **Spatial Statistics**: Ordinary Kriging, variogram modelling, and cross-validation for geographic data patterns
+- **Extreme Value Theory (EVT)**: Rare-event modelling and uncertainty quantification on historical athletics records
+
+#### **Data Operations & Quality Assurance**
+- **Data Reconciliation**: Multi-system validation, discrepancy investigation, and exception analysis
+- **Process Automation**: Standardising recurring reporting cycles and transforming manual workflows into repeatable templates
+
+#### **Business Intelligence & Reporting**
+- **Dashboards & MIS**: Interactive Power BI visuals, RAG status tracking, and KPI reporting
+- **Advanced Excel**: Pivot tables, XLOOKUP/VLOOKUP, INDEX-MATCH, and SUMIFS
+
+---
+
+### 📊 Featured Projects
+
+#### **1. 🌊 Marine Environmental Data Forecasting**
+- **Tech**: Python, Time-Series Analysis, Correlation Modelling, LSTM
+- Analysed **40+ years** of nutrient and plankton datasets using statistical time-series methods and **LSTM neural networks** to uncover long-term ecological trends
+
+#### **2. 🗺️ Spatial Statistics with Kriging**
+- **Tech**: R, Ordinary Kriging, Variogram Modelling, Cross-Validation
+- Investigated geographic patterns by fitting spatial variograms and validating **Ordinary Kriging** predictions through cross-validation
+
+#### **3. 🏃‍♀️ Extreme Value Theory: Women's 100m Record Analysis**
+- **Tech**: R, Extreme Value Theory (EVT), Uncertainty Quantification
+- Modelled tail behavior and rare events on historical athletics data to estimate the probability of a women's 100m world record being broken
+
+---
+
+### 🛠️ Technical Skills
 
 <p align="left">
 <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white"/>
@@ -75,18 +97,46 @@
 
 ---
 
-### 🎓 Education & Certifications
+### 📈 GitHub Stats & Activity
 
-- **MSc in Statistics** — University of Exeter, UK *(2024 – 2025)*
-- **BSc in Statistics** — Mar Ivanios College, India *(2021 – 2024, Grade: A)*
-- 📜 **SAS Programmer Professional Certificate** — Coursera *(In Progress)*
-- 📜 **Microsoft Power BI Data Analyst Professional Certificate** — Coursera *(In Progress)*
+<div align="center">
+
+<!-- Reliable Mirror for GitHub Stats & Top Languages -->
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=VaishnaviBS03&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=VaishnaviBS03&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+<!-- Working GitHub Streak Stats -->
+<img src="https://streak-stats.demolab.com/?user=VaishnaviBS03&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+<!-- Reliable Contribution Graph (non-Vercel) -->
+<img src="https://ghchart.rshah.org/3b82f6/VaishnaviBS03" alt="Contribution Graph" width="90%" />
+
+</div>
 
 ---
 
-### 🌱 Also Exploring
+### 🎓 Education & Certifications
 
-- Clinical research statistics, biostatistical reporting, and SAS programming
+**MSc in Statistics**
+University of Exeter, UK | 2024 – 2025
+
+**BSc in Statistics**
+Mar Ivanios College, India | 2021 – 2024 | Grade: **A**
+
+- 📜 **SAS Programmer Professional Certificate** — Coursera *(Oct 2026 – Present)*
+- 📜 **Microsoft Power BI Data Analyst Professional Certificate** — Coursera *(Jul 2026 – Present)*
+
+---
+
+### 🌱 Currently Exploring
+
+- Clinical research statistics and biostatistical analysis
+- Advanced SAS programming and statistical reporting
+- End-to-end automated BI dashboards in Power BI
 
 ---
 
